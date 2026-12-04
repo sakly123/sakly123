@@ -1,7 +1,3 @@
-<img src="assets/banner.svg" alt="Ahlem Sakly, Cloud Computing et Cybersécurité" width="100%">
-
-Cloud Computing & Cybersecurity engineering student, looking for a 2027 PFE internship.
-
 <img src="assets/banner-animated.svg" alt="Ahlem Sakly, Cloud Computing et Cybersécurité" width="100%">
 
 <p align="center">
@@ -73,10 +69,6 @@ languages: [Arabic, French, English]
 
 ### 📊 GitHub stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sakly123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0f1c&title_color=22d3ee&icon_color=a78bfa&text_color=c9d7e8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakly123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0f1c&title_color=22d3ee&text_color=c9d7e8" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sakly123&theme=tokyonight&hide_border=true&background=0a0f1c&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee" />
 </p>
